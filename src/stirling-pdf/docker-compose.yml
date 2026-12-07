@@ -1,0 +1,26 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: stirlingtools/stirling-pdf:3.5.0
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      - /Volume1/DockerAppData/__APP_ID__/configs:/configs
+      - /Volume1/DockerAppData/__APP_ID__/logs:/logs
+      - /Volume1/DockerAppData/__APP_ID__/pipeline:/pipeline
+    ports:
+      - "18085:8080"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fs --max-time 10 http://127.0.0.1:8080/api/v1/info/status | grep -q 'UP'"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 120s
+
+x-app-meta:
+  web:
+    port: 18085
+    protocol: http

@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Stirling PDF TOS 7 Docker application.
+# File name MUST be: stirling-pdf.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF 是一款为 TerraMaster NAS 打造的自托管 PDF 工具箱。合并、拆分、压缩、转换、签名、涂抹和 OCR 都在本地完成，文件不会离开您的 NAS。基于 Stirling PDF 官方 Docker 镜像（MIT 许可证）打包。首次运行时，请使用登录页显示的默认管理员账号（admin / stirling）登录，然后立即在设置中修改密码。"
+
+[zh-hk]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF 是一款為 TerraMaster NAS 打造的自託管 PDF 工具箱。合併、拆分、壓縮、轉換、簽名、塗抹和 OCR 都在本地完成，檔案不會離開您的 NAS。基於 Stirling PDF 官方 Docker 映像（MIT 授權）打包。首次運行時，請使用登錄頁顯示的預設管理員賬號（admin / stirling）登錄，然後立即在設定中修改密碼。"
+
+[en-us]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF is a self-hosted PDF toolbox for your TerraMaster NAS. Merge, split, compress, convert, sign, redact and OCR your PDFs locally — files never leave your NAS. Packaged from the official Stirling PDF Docker image (MIT). On first run, sign in with the default administrator account (admin / stirling) shown on the login page, then change the password immediately in Settings."
+
+[ko-kr]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF는 TerraMaster NAS를 위한 자체 호스팅 PDF 도구 모음입니다. 병합, 분할, 압축, 변환, 서명, 수정 및 OCR을 로컬에서 수행하므로 파일이 NAS를 벗어나지 않습니다. 공식 Stirling PDF Docker 이미지(MIT 라이선스)를 기반으로 패키징되었습니다. 첫 실행 시 로그인 페이지에 표시된 기본 관리자 계정(admin / stirling)으로 로그인한 뒤 설정에서 즉시 비밀번호를 변경하세요."
+
+[ja-jp]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF は TerraMaster NAS 向けのセルフホスト型 PDF ツールボックスです。結合・分割・圧縮・変換・署名・墨消し・OCR をすべてローカルで処理し、ファイルが NAS の外に出ることはありません。公式 Stirling PDF Docker イメージ（MIT ライセンス）を基にパッケージ化しました。初回起動時はログイン画面に表示される既定の管理者アカウント（admin / stirling）でサインインし、設定ですぐにパスワードを変更してください。"
+
+[de-de]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF ist eine selbst gehostete PDF-Werkzeugsammlung für Ihr TerraMaster NAS. Führen Sie PDFs zusammen, teilen, komprimieren, konvertieren, signieren, schwärzen und OCR-verarbeiten Sie sie lokal — Dateien verlassen Ihr NAS nie. Paketiert aus dem offiziellen Stirling-PDF-Docker-Image (MIT-Lizenz). Melden Sie sich beim ersten Start mit dem Standard-Administratorkonto (admin / stirling) an, das auf der Anmeldeseite angezeigt wird, und ändern Sie das Passwort sofort in den Einstellungen."
+
+[fr-fr]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF est une boîte à outils PDF auto-hébergée pour votre NAS TerraMaster. Fusionnez, divisez, compressez, convertissez, signez, caviardez et passez vos PDF à l'OCR localement — vos fichiers ne quittent jamais votre NAS. Package créé à partir de l'image Docker officielle Stirling PDF (licence MIT). Lors du premier lancement, connectez-vous avec le compte administrateur par défaut (admin / stirling) affiché sur la page de connexion, puis changez immédiatement le mot de passe dans les paramètres."
+
+[it-it]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF è una cassetta degli attrezzi PDF self-hosted per il tuo NAS TerraMaster. Unisci, dividi, comprimi, converti, firma, oscura ed esegui l'OCR dei tuoi PDF in locale — i file non lasciano mai il tuo NAS. Pacchetto basato sull'immagine Docker ufficiale di Stirling PDF (licenza MIT). Al primo avvio, accedi con l'account amministratore predefinito (admin / stirling) mostrato nella pagina di accesso, quindi cambia subito la password nelle Impostazioni."
+
+[es-es]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF es una caja de herramientas PDF autohospedada para tu NAS TerraMaster. Combina, divide, comprime, convierte, firma, redacta y aplica OCR a tus PDF localmente — los archivos nunca salen de tu NAS. Empaquetado desde la imagen Docker oficial de Stirling PDF (licencia MIT). En el primer inicio, inicia sesión con la cuenta de administrador predeterminada (admin / stirling) que se muestra en la página de acceso y cambia la contraseña de inmediato en Ajustes."
+
+[hu-hu]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "A Stirling PDF egy önkiszolgáló PDF-eszköztár TerraMaster NAS eszközökhöz. Egyesítse, ossza fel, tömörítse, alakítsa át, írja alá, feketítse ki és OCR-ezze PDF-jeit helyben — a fájlok soha nem hagyják el a NAS-t. A hivatalos Stirling PDF Docker-kép (MIT licenc) alapján csomagolva. Első indításkor jelentkezzen be a bejelentkezési oldalon megjelenő alapértelmezett rendszergazdai fiókkal (admin / stirling), majd azonnal változtassa meg a jelszót a Beállításokban."
+
+[pl-pl]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF to samodzielnie hostowany zestaw narzędzi PDF dla Twojego NAS TerraMaster. Łącz, dziel, kompresuj, konwertuj, podpisuj, zaczerniaj i przetwarzaj OCR swoje PDF lokalnie — pliki nigdy nie opuszczają Twojego NAS. Spakowano na podstawie oficjalnego obrazu Docker Stirling PDF (licencja MIT). Przy pierwszym uruchomieniu zaloguj się przy użyciu domyślnego konta administratora (admin / stirling) wyświetlanego na stronie logowania, a następnie natychmiast zmień hasło w Ustawieniach."
+
+[tr-tr]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF, TerraMaster NAS'ınız için kendi kendine barındırılan bir PDF araç kutusudur. PDF'lerinizi yerel olarak birleştirin, bölün, sıkıştırın, dönüştürün, imzalayın, karartın ve OCR uygulayın — dosyalarınız NAS'ınızdan asla ayrılmaz. Resmi Stirling PDF Docker görüntüsünden (MIT lisansı) paketlenmiştir. İlk çalıştırmada, oturum açma sayfasında gösterilen varsayılan yönetici hesabıyla (admin / stirling) oturum açın ve ardından şifreyi Ayarlar bölümünden hemen değiştirin."
+
+[ru-ru]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF — это автономный набор инструментов для работы с PDF на вашем NAS TerraMaster. Объединяйте, разделяйте, сжимайте, конвертируйте, подписывайте, редактируйте и распознавайте (OCR) PDF локально — файлы никогда не покидают ваш NAS. Пакет собран из официального Docker-образа Stirling PDF (лицензия MIT). При первом запуске войдите с учетной записью администратора по умолчанию (admin / stirling), указанной на странице входа, а затем сразу измените пароль в настройках."
+
+[pt-pt]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "O Stirling PDF é uma caixa de ferramentas PDF autoalojada para o seu NAS TerraMaster. Una, divida, comprima, converta, assine, redija e aplique OCR aos seus PDF localmente — os ficheiros nunca saem do seu NAS. Empacotado a partir da imagem Docker oficial do Stirling PDF (licença MIT). Na primeira execução, inicie sessão com a conta de administrador predefinida (admin / stirling) apresentada na página de início de sessão e altere imediatamente a palavra-passe nas Definições."
+
+[cs-cz]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF is a self-hosted PDF toolbox for your TerraMaster NAS. Merge, split, compress, convert, sign, redact and OCR your PDFs locally — files never leave your NAS. Packaged from the official Stirling PDF Docker image (MIT). On first run, sign in with the default administrator account (admin / stirling) shown on the login page, then change the password immediately in Settings."
+
+[da-dk]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF is a self-hosted PDF toolbox for your TerraMaster NAS. Merge, split, compress, convert, sign, redact and OCR your PDFs locally — files never leave your NAS. Packaged from the official Stirling PDF Docker image (MIT). On first run, sign in with the default administrator account (admin / stirling) shown on the login page, then change the password immediately in Settings."
+
+[nl-nl]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF is a self-hosted PDF toolbox for your TerraMaster NAS. Merge, split, compress, convert, sign, redact and OCR your PDFs locally — files never leave your NAS. Packaged from the official Stirling PDF Docker image (MIT). On first run, sign in with the default administrator account (admin / stirling) shown on the login page, then change the password immediately in Settings."
+
+[nb-no]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF is a self-hosted PDF toolbox for your TerraMaster NAS. Merge, split, compress, convert, sign, redact and OCR your PDFs locally — files never leave your NAS. Packaged from the official Stirling PDF Docker image (MIT). On first run, sign in with the default administrator account (admin / stirling) shown on the login page, then change the password immediately in Settings."
+
+[sv-se]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF is a self-hosted PDF toolbox for your TerraMaster NAS. Merge, split, compress, convert, sign, redact and OCR your PDFs locally — files never leave your NAS. Packaged from the official Stirling PDF Docker image (MIT). On first run, sign in with the default administrator account (admin / stirling) shown on the login page, then change the password immediately in Settings."
+
+[el-gr]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF is a self-hosted PDF toolbox for your TerraMaster NAS. Merge, split, compress, convert, sign, redact and OCR your PDFs locally — files never leave your NAS. Packaged from the official Stirling PDF Docker image (MIT). On first run, sign in with the default administrator account (admin / stirling) shown on the login page, then change the password immediately in Settings."
+
+[ro-ro]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF is a self-hosted PDF toolbox for your TerraMaster NAS. Merge, split, compress, convert, sign, redact and OCR your PDFs locally — files never leave your NAS. Packaged from the official Stirling PDF Docker image (MIT). On first run, sign in with the default administrator account (admin / stirling) shown on the login page, then change the password immediately in Settings."
+
+[th-th]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF is a self-hosted PDF toolbox for your TerraMaster NAS. Merge, split, compress, convert, sign, redact and OCR your PDFs locally — files never leave your NAS. Packaged from the official Stirling PDF Docker image (MIT). On first run, sign in with the default administrator account (admin / stirling) shown on the login page, then change the password immediately in Settings."
+
+[vi-vn]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF is a self-hosted PDF toolbox for your TerraMaster NAS. Merge, split, compress, convert, sign, redact and OCR your PDFs locally — files never leave your NAS. Packaged from the official Stirling PDF Docker image (MIT). On first run, sign in with the default administrator account (admin / stirling) shown on the login page, then change the password immediately in Settings."
+
+[id-id]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF is a self-hosted PDF toolbox for your TerraMaster NAS. Merge, split, compress, convert, sign, redact and OCR your PDFs locally — files never leave your NAS. Packaged from the official Stirling PDF Docker image (MIT). On first run, sign in with the default administrator account (admin / stirling) shown on the login page, then change the password immediately in Settings."
+
+[ar-sa]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF is a self-hosted PDF toolbox for your TerraMaster NAS. Merge, split, compress, convert, sign, redact and OCR your PDFs locally — files never leave your NAS. Packaged from the official Stirling PDF Docker image (MIT). On first run, sign in with the default administrator account (admin / stirling) shown on the login page, then change the password immediately in Settings."
+
+[he-il]
+name = "Stirling PDF"
+auth = "__PUBLISHER__"
+descript = "Stirling PDF is a self-hosted PDF toolbox for your TerraMaster NAS. Merge, split, compress, convert, sign, redact and OCR your PDFs locally — files never leave your NAS. Packaged from the official Stirling PDF Docker image (MIT). On first run, sign in with the default administrator account (admin / stirling) shown on the login page, then change the password immediately in Settings."
