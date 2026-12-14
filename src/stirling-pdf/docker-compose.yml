@@ -4,6 +4,8 @@ services:
   __APP_ID__:
     image: stirlingtools/stirling-pdf:3.5.0
     container_name: __APP_ID__
+    # Non-root (V1 remediation 2026-12-14): runs as 1000:1000.
+    user: "1000:1000"
     restart: unless-stopped
     volumes:
       - /Volume1/DockerAppData/__APP_ID__/configs:/configs

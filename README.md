@@ -20,7 +20,7 @@ Releases) follows the TOS 7 Application Development Guide, Chapter 9
 
 The package runs the **official upstream Docker image**
 `stirlingtools/stirling-pdf:3.5.0` (multi-architecture: `linux/amd64` +
-`linux/arm64`), pinned to a fixed version tag. It starts as root and the image's own entrypoint drops the server process to the unprivileged `stirlingpdfuser`, uses no privileged mode and no host networking, and stores all
+`linux/arm64`), pinned to a fixed version tag. Version 3.5.0-1 runs the container as the unprivileged user 1000:1000 (V1 rectification; the upstream entrypoint's root-only steps are all guarded by a root check, and it runs the server as the invoking user when not root). It uses no privileged mode and no host networking, and stores all
 data under the TOS application data root (`DockerAppData/stirling-pdf-fe2131art/`):
 
 - `configs/` — application configuration (`/configs`)
@@ -52,10 +52,10 @@ This package keeps the upstream default administrator account (`admin` / `stirli
 ## Building the package
 
 ```bash
-python3 build_packages.py --app stirling-pdf --publisher "<your registered developer name>"
+python3 build_packages.py
 ```
 
-This regenerates `dist/stirling-pdf/<platform>/stirling-pdf-fe2131art.tar.gz`
+This regenerates `dist/<platform>/stirling-pdf_<platform>.tar.gz`
 (plus `.sha256`) from the sources in `src/`. The publisher string must
 match the developer name registered on the
 [TOS Developer Platform](https://developer.terra-master.com).
@@ -67,7 +67,7 @@ please open an issue in this repository.
 
 Upstream project: https://github.com/Stirling-Tools/Stirling-PDF
 
-## License & attribution
+## Licence & attribution
 
 Stirling PDF is developed by Stirling PDF Inc. and contributors and is licensed
 under the **MIT License**. The full upstream license text is included in
@@ -86,4 +86,4 @@ Privacy policy: this package stores all application data only in its TOS data fo
 
 ## Third-party API disclosure
 
-Third-party API disclosure: this packaging adds no third-party API calls, analytics or telemetry of its own. Any external connections are made by the upstream application itself as part of its own features (such as integrations, notifications or update checks that the user configures or enables), sending only the data needed for those features to the destinations involved; see the upstream documentation linked above for details.
+Third-party API disclosure: by default the browser checks supabase.stirling.com for updates (version, edition, login status; disable with SYSTEM_SHOWUPDATE=false). Anonymous analytics (PostHog EU) are sent only after the first admin opts in; AI features are off unless you configure them. Documents stay on this NAS; optional OCR providers are contacted only if you configure them.
